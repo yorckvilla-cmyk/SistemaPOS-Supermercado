@@ -66,3 +66,11 @@ La carpeta de la aplicación incorpora Java. Para conectarla desde otro equipo, 
 - `src/Datos` contiene `dConexion`, consultas parametrizadas, los nueve DAO y los archivos locales. Una transacción guarda cada venta con sus líneas, existencias y comprobante.
 - `src/Presentacion` contiene las ventanas `p...`, formularios Swing y listados `JTable`. Los errores de entrada, conexión y archivos se comunican en la interfaz.
 
+```markdown
+## Descarga del ejecutable (sin Eclipse)
+
+Descarga la versión lista para Windows desde la sección de **Releases**:
+
+- **Ejecutable Windows 64 bits:** [Descargar Supermercado POS v1.0.0](https://github.com/yorckvilla-cmyk/SistemaPOS-Supermercado/releases/latest)
+- **Script de base de datos:** [`supermercado_pos.sql`](./supermercado_pos.sql)
+```
